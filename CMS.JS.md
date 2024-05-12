@@ -11,4 +11,4 @@ Selection mode: Select simple or advanced mode on the start interface.
 Observing patterns: After the countdown starts, carefully observe and remember the positions of multiple patterns.
 Memory Challenge: The countdown ends and the system randomly changes the positions of two patterns.
 Identify changes: With your observation, identify the transformed pattern and successfully proceed to the next round.
-![Simulator Screenshot - iPhone 8 Plus - 2024-05-11 at 14 56 34](https://github.com/weqrewqre/CMS.JS/assets/157354431/4036811c-bf2d-4dd8-b24a-aae01223b0b1)
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-12 at 21 55 13](https://github.com/weqrewqre/CMS.JS/assets/157354431/42c89b5b-71e6-45f5-a1ed-5e102ec36c58)
